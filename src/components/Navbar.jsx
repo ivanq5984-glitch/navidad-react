@@ -1,45 +1,29 @@
+import { NavLink } from 'react-router-dom'
 
-import { Link } from 'react-router-dom'
+const enlaces = [
+  { ruta: '/', texto: 'Inicio' },
+  { ruta: '/galeria', texto: 'Galeria' },
+  { ruta: '/imagenes', texto: 'Imagenes' },
+  { ruta: '/juegos', texto: 'Juegos' },
+  { ruta: '/contacto', texto: 'Contacto' }
+]
 
 function Navbar() {
   return (
-    <nav className="navbar navbar-expand-lg navbar-dark bg-success">
+    <nav className="navbar navbar-expand-lg navbar-dark sitio-navbar sticky-top">
       <div className="container">
-        <Link className="navbar-brand fw-bold" to="/">
-           Navidad Magica
-        </Link>
-
-        <button
-          className="navbar-toggler"
-          type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#menuNav"
-        >
+        <NavLink className="navbar-brand marca" to="/">Navidad <span>Magica</span></NavLink>
+        <button className="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu">
           <span className="navbar-toggler-icon"></span>
         </button>
-
-        <div className="collapse navbar-collapse" id="menuNav">
-          <ul className="navbar-nav ms-auto">
-            <li className="nav-item">
-              <Link className="nav-link" to="/">Inicio</Link>
-            </li>
-
-            <li className="nav-item">
-              <Link className="nav-link" to="/galeria">Galeria</Link>
-            </li>
-
-            <li className="nav-item">
-              <Link className="nav-link" to="/imagenes">Imagenes</Link>
-            </li>
-
-            <li className="nav-item">
-              <Link className="nav-link" to="/juegos">Juegos</Link>
-            </li>
-
-            <li className="nav-item">
-              <Link className="nav-link" to="/contacto">Contacto</Link>
-            </li>
-          </ul>
+        <div className="collapse navbar-collapse" id="menuPrincipal">
+          <div className="navbar-nav ms-auto">
+            {enlaces.map((enlace) => (
+              <NavLink key={enlace.ruta} end={enlace.ruta === '/'} className={({ isActive }) => `nav-link px-lg-3 ${isActive ? 'active' : ''}`} to={enlace.ruta}>
+                {enlace.texto}
+              </NavLink>
+            ))}
+          </div>
         </div>
       </div>
     </nav>

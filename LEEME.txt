@@ -1,0 +1,9 @@
+PROYECTO NAVIDAD MAGICA
+
+Proyecto desarrollado con React, Vite y Bootstrap.
+
+Paginas: Inicio, Galeria, Imagenes, Juegos y Contacto.
+
+Para publicar en Vercel: subir el contenido de esta carpeta al repositorio conectado. No subir node_modules.
+
+El formulario de contacto es demostrativo; no envia correos ni guarda datos en un servidor.

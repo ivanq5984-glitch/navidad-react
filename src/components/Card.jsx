@@ -1,19 +1,13 @@
-
-function Card({ title, description, image }) {
+function Card({ imagen, etiqueta, titulo, descripcion }) {
   return (
-    <div className="card shadow h-100">
-      <img
-        src={image}
-        className="card-img-top"
-        alt={title}
-        style={{ height: "220px", objectFit: "cover" }}
-      />
-
-      <div className="card-body text-center">
-        <h3 className="card-title">{title}</h3>
-        <p className="card-text">{description}</p>
+    <article className="tarjeta-navidad h-100">
+      <img src={imagen} className="tarjeta-imagen" alt={etiqueta || titulo} loading="lazy" />
+      <div className="tarjeta-contenido">
+        {etiqueta && <span className="etiqueta">{etiqueta}</span>}
+        <h3>{titulo}</h3>
+        <p>{descripcion}</p>
       </div>
-    </div>
+    </article>
   )
 }
 
