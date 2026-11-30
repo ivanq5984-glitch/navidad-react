@@ -4,19 +4,19 @@ import { useState } from 'react'
 function Juegos() {
   const questions = [
     {
-      question: "When is Christmas celebrated?",
-      options: ["December 25", "January 1", "October 31"],
-      answer: "December 25"
+      question: "¿Cuando se celebra navidad?",
+      options: ["Diciembre 25", "Enero 1", "Octubre 31"],
+      answer: "Diciembre 25"
     },
     {
-      question: "What color is Santa Claus suit?",
-      options: ["Blue", "Red", "Green"],
-      answer: "Red"
+      question: "¿De que color es el traje de Santa Claus?",
+      options: ["Azul", "Rojo", "Verde"],
+      answer: "Rojo"
     },
     {
-      question: "What do people decorate at Christmas?",
-      options: ["A Christmas tree", "A bicycle", "A car"],
-      answer: "A Christmas tree"
+      question: "¿Que arman las personas en Navidad?",
+      options: ["Un Arbol de Navidad", "Una Bicicleta", "Un Auto"],
+      answer: "Un Arbol de Navidad"
     }
   ]
 
